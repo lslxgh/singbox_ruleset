@@ -1,0 +1,17 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "17u.net",
+        "17usoft.com",
+        "elongstatic.com",
+        "40017.cn",
+        "elong.com",
+        "17u.cn",
+        "17usoft.net",
+        "ly.com"
+      ]
+    }
+  ],
+  "version": 2
+}

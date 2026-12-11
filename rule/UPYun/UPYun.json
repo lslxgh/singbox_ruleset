@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "authbus.com",
+        "aicdn3.com",
+        "sktcdn.com",
+        "yupoo.com",
+        "aicdn2.com",
+        "shangzhibo.tv",
+        "upyun.com",
+        "aicdn4.com",
+        "shangketang.com",
+        "aicdn.com",
+        "upaiyun.com",
+        "zhidian-inc.cn",
+        "upcdn.net",
+        "upai.com",
+        "oncdp.com",
+        "aicdn5.com"
+      ]
+    }
+  ],
+  "version": 2
+}

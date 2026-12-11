@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "atttvnow.com",
+        "attwatchtv.com",
+        "nettyinternet.com",
+        "att.tv",
+        "dtvce.com",
+        "directv.com"
+      ]
+    }
+  ],
+  "version": 2
+}

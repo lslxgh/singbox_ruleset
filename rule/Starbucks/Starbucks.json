@@ -1,0 +1,41 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "starbucks.com.co",
+        "sbux.com.my",
+        "starbucks.de",
+        "starbucks.com.kz",
+        "starbucks.com.mx",
+        "starbucks.com.my",
+        "starbucks.co.th",
+        "starbucks.bg",
+        "starbucks.ad",
+        "starbucks.com.hk",
+        "starbucks.co.uk",
+        "starbucks.ch",
+        "starbucks-stars.com",
+        "starbucksathome.com",
+        "starbucks.co.id",
+        "starbucksreserve.com",
+        "starbucks.com",
+        "sbuxcard.com",
+        "starbucks.ie",
+        "starbucks.co.jp",
+        "starbucks.ca",
+        "starbucks.com.cn",
+        "starbucks.co.nz",
+        "starbucks.at",
+        "starbucks.be",
+        "starbucks.com.bn",
+        "starbucks.com.ar",
+        "starbucks.com.gr",
+        "starbucks.co.za",
+        "starbucks.com.kh",
+        "starbucks.com.cy",
+        "starbucks.fr"
+      ]
+    }
+  ],
+  "version": 2
+}

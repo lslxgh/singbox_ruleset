@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "3gcare.cn",
+        "nubia.net.cn",
+        "redmagic.com",
+        "ztehotel.com",
+        "ztehotel.com.cn",
+        "nubia.mobi",
+        "ztedevice.com.cn",
+        "ztedevices.com",
+        "nubia.com.cn",
+        "ztemall.com",
+        "zte.net",
+        "nubia.cc",
+        "ztems.com",
+        "shouhubao.com.cn",
+        "ztehotel.net",
+        "zte.com.cn",
+        "ztedevice.com",
+        "zxingyun.com",
+        "nubia.cn",
+        "nubia.com"
+      ]
+    }
+  ],
+  "version": 2
+}

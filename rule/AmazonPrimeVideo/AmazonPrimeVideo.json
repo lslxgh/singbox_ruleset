@@ -1,0 +1,43 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "d1v5ir2lpwr8os.cloudfront.net",
+        "d25xi40x97liuc.cloudfront.net",
+        "d22qjgkvxw22r6.cloudfront.net",
+        "dmqdd6hw24ucf.cloudfront.net",
+        "d27xxe7juh1us6.cloudfront.net"
+      ],
+      "domain_keyword": [
+        "avoddashs"
+      ],
+      "domain_suffix": [
+        "amazonvideo.com",
+        "amazonprimevideos.com",
+        "media-amazon.com",
+        "amazonvideo.cc",
+        "primevideo.com",
+        "atv-ps.amazon.com",
+        "aiv-cdn.net",
+        "amazonprimevideo.com.cn",
+        "fls-na.amazon.com",
+        "aiv-delivery.net",
+        "primevideo.tv",
+        "primevideo.info",
+        "prime-video.com",
+        "primevideo.cc",
+        "amazonprimevideo.cn",
+        "llnwd.net",
+        "avodmp4s3ww-a.akamaihd.net",
+        "primevideo.org",
+        "pv-cdn.net"
+      ]
+    },
+    {
+      "process_name": [
+        "com.amazon.avod.thirdpartyclient"
+      ]
+    }
+  ],
+  "version": 2
+}

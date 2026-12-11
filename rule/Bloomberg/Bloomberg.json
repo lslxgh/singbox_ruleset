@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "bloombergbeta.com",
+        "bloombergapps.com",
+        "bwbx.io",
+        "newenergyfinance.com",
+        "tictoc.video",
+        "bnef.com",
+        "bmia.org",
+        "gotraffic.net",
+        "neweconomyforum.com",
+        "bloomberg.co.kr",
+        "quicktake.video",
+        "bloombergarcade.com",
+        "blpprofessional.com",
+        "techatbloomberg.com",
+        "businessweek.com",
+        "bloomberg.tv",
+        "londonmithraeum.com",
+        "bloomberg.com.br",
+        "citylab.com",
+        "bloomberg.com",
+        "bloomberg.fm",
+        "businessweekmag.com"
+      ]
+    }
+  ],
+  "version": 2
+}

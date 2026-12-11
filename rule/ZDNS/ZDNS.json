@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "zdns.net.cn",
+        "zdns.org.cn",
+        "zdns.cn",
+        "zdnscloud.com.cn",
+        "zdnscloud.org.cn",
+        "zdnscloud.net.cn",
+        "zdnscloud.cn",
+        "zdnscloud.info",
+        "zdnscloud.net",
+        "zdnscloud.biz",
+        "zdnscloud.com",
+        "zcmbc.com.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

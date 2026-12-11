@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "weiguan.com",
+        "ku6.cn",
+        "ku6img.com",
+        "ku6vms.com",
+        "feedsp.com",
+        "ku6cdn.com",
+        "ku6.com",
+        "juchang.cn",
+        "ku6.com.cn",
+        "ku6.net",
+        "juchang.com.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

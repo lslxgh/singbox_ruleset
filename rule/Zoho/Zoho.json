@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "zohostatic.in",
+        "zohoschools.com",
+        "zoho.eu",
+        "zohostatic.com",
+        "zohowebstatic.com",
+        "zoho.in",
+        "zoho.com",
+        "zohomeetups.com",
+        "zohocdn.com",
+        "zohouniversity.com",
+        "zohopublic.com",
+        "zohomerchandise.com",
+        "zoho.com.au"
+      ]
+    }
+  ],
+  "version": 2
+}

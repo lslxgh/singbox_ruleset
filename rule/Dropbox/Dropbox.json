@@ -1,0 +1,26 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "dropbox.tech",
+        "db.tt",
+        "dropboxmail.com",
+        "dropbox.com",
+        "dropboxapi.com",
+        "dropbox.zendesk.com",
+        "dropboxpartners.com",
+        "dropboxforums.com",
+        "dropboxforum.com",
+        "paper-attachments.s3.amazonaws.com",
+        "getdropbox.com",
+        "dropboxcaptcha.com",
+        "dropboxinsiders.com",
+        "dropboxstatic.com",
+        "dropboxusercontent.com",
+        "dropbox-dns.com",
+        "dropboxbusiness.com"
+      ]
+    }
+  ],
+  "version": 2
+}
